@@ -130,14 +130,17 @@
       <div class="info">
         <p class="tipo">TCC · Engenharia de Computação · UCL · 2026</p>
         <h3>RadarTorres: detecção de alvos e seleção automática de torres</h3>
-        <p>Trabalho de conclusão de curso, em dupla, sobre um protótipo didático que detecta alvos com sensores ultrassônicos ligados a um Arduino (simulando em escala de laboratório o papel de um radar), mostra a posição de cada um num radar circular e decide quais torres, entre as dispostas ao redor de uma base central, devem engajar cada alvo. O acionamento é apenas demonstrativo (LED ou laser de baixa potência).</p>
+        <p>Trabalho de conclusão de curso, em dupla: um protótipo didático em que sensores ultrassônicos ligados a um Arduino fazem o papel de um radar em escala de laboratório. A aplicação desktop mostra cada alvo num radar circular e decide quais torres, ao redor de uma base central, devem engajá-lo. O acionamento é apenas demonstrativo e a validação foi feita em simulação.</p>
         <ul class="pontos">
-          <li>Controlador híbrido: uma heurística determinística filtra as torres elegíveis e veta acionamentos inseguros, e uma rede neural evoluída pelo algoritmo NEAT ajusta a prioridade dentro desse espaço</li>
-          <li>Software desktop em C#/WPF com comunicação serial com o Arduino, modo de simulação completo, detecção por câmera e banco de dados para auditoria</li>
-          <li>Avaliação pareada em 200 cenários de teste reservados: o controlador híbrido empatou com a heurística pura, um resultado negativo registrado com transparência, junto das falhas metodológicas encontradas no treinamento</li>
-          <li>Estrutura física projetada com peças para impressão 3D, desenho técnico e diagrama elétrico</li>
+          <li>Aplicação desktop em C# (.NET 9 e WPF, padrão MVVM) com comunicação serial com o Arduino, controle de acesso por perfil de usuário e banco SQLite com trilha de auditoria</li>
+          <li>Visão computacional executada localmente, em CPU, com YOLO26n no ONNX Runtime e comparação das detecções com o perfil do alvo cadastrado</li>
+          <li>Controlador híbrido: regras determinísticas filtram as torres elegíveis e vetam acionamentos inseguros, e uma rede neural evoluída com NEAT (SharpNEAT) ajusta a prioridade dentro desse espaço</li>
+          <li>Avaliação experimental em 200 cenários de teste reservados, com teste de Wilcoxon e intervalo de confiança de 95%: a rede não trouxe ganho sobre as regras, um resultado negativo reportado com transparência</li>
+          <li>Investigação de resultados inesperados que revelou três falhas metodológicas no treinamento, como uma premissa errada na simulação que mascarava a evolução da rede</li>
+          <li>Documentação de engenharia: 25 requisitos funcionais e 20 não funcionais com matriz de rastreabilidade, arquitetura, implantação e modelo de dados</li>
+          <li>Estrutura física projetada com peças para impressão 3D, desenho técnico e diagrama elétrico (montagem como trabalho futuro)</li>
         </ul>
-        <ul class="tags"><li>C#</li><li>WPF</li><li>Arduino</li><li>Neuroevolução (NEAT)</li><li>Visão computacional</li><li>Impressão 3D</li></ul>
+        <ul class="tags"><li>C#</li><li>.NET 9</li><li>WPF</li><li>SQLite</li><li>Arduino</li><li>YOLO</li><li>ONNX Runtime</li><li>Neuroevolução (NEAT)</li></ul>
       </div>
       <ul class="fotos-tcc" aria-label="Fotos do TCC">
         <li class="foto-vaga"><span>Foto com o projeto aprovado</span></li>
@@ -186,9 +189,9 @@
     <h2><span class="num">03</span> Habilidades</h2>
     <div class="grupos">
       <div><h3>Linguagens</h3><ul class="tags"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>HTML</li><li>CSS</li><li>C</li><li>C++</li><li>C#</li><li>PowerShell</li></ul></div>
-      <div><h3>IA generativa e automação</h3><ul class="tags"><li>Claude Code (vibe coding)</li><li>Claude</li><li>Gemini</li><li>GitHub Copilot</li><li>Microsoft Copilot</li><li>Engenharia de prompt</li><li>Power Automate</li><li>Power Apps</li></ul></div>
+      <div><h3>IA generativa e automação</h3><ul class="tags"><li>Claude Code (vibe coding)</li><li>Claude</li><li>Gemini</li><li>GitHub Copilot</li><li>Microsoft Copilot</li><li>Engenharia de prompt</li><li>Visão computacional (YOLO, ONNX)</li><li>Neuroevolução (NEAT)</li><li>Power Automate</li><li>Power Apps</li></ul></div>
       <div><h3>Dados</h3><ul class="tags"><li>Análise de dados</li><li>Pipelines ETL</li><li>Modelagem dimensional</li><li>Data quality</li><li>SQLite</li><li>Power BI</li><li>Excel avançado</li></ul></div>
-      <div><h3>Ferramentas</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>Node.js</li><li>Vite</li><li>WebRTC</li><li>PWA</li><li>Capacitor (Android)</li></ul></div>
+      <div><h3>Ferramentas</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>Node.js</li><li>.NET / WPF</li><li>Arduino</li><li>Vite</li><li>WebRTC</li><li>PWA</li><li>Capacitor (Android)</li></ul></div>
     </div>
     <p class="idiomas"><b>Idiomas:</b> português nativo · inglês intermediário-avançado (B2)</p>
   </section>
