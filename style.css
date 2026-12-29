@@ -199,15 +199,12 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
 .projeto.tcc { grid-template-columns: 1fr; gap: 24px; }
 .fotos-tcc {
   list-style: none; padding: 0; margin: 0;
-  display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
 }
 .fotos-tcc li { aspect-ratio: 4 / 3; border-radius: var(--raio); overflow: hidden; }
 .fotos-tcc img { width: 100%; height: 100%; object-fit: cover; border: 1px solid var(--borda); border-radius: var(--raio); }
-.fotos-tcc .destaque { grid-column: 1 / -1; aspect-ratio: auto; }
 .fotos-tcc img.diagrama { object-fit: contain; background: #fff; }
-.fotos-tcc .destaque img { aspect-ratio: 16 / 9; }
 
 @media (max-width: 800px) {
-  .fotos-tcc { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .fotos-tcc .destaque { grid-column: 1 / -1; }
+  .fotos-tcc { grid-template-columns: 1fr; gap: 12px; }
 }
